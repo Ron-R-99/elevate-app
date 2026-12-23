@@ -7,4 +7,3 @@ Static pages for the Elevate iPhone app, served by GitHub Pages at https://ron-r
 - `index.html` – small landing page
 
 
-Support email placeholder: replace `SUPPORT_EMAIL_HERE` in the pages once chosen.
